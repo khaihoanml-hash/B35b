@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #dbeafe, #eff6ff);
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.timer-container {
+    background: white;
+    width: 100%;
+    max-width: 500px;
+    padding: 40px 25px;
+    border-radius: 15px;
+    text-align: center;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    color: #0d6efd;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.description {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+#timer {
+    font-size: 75px;
+    font-weight: bold;
+    color: #0d6efd;
+    margin-bottom: 30px;
+    font-variant-numeric: tabular-nums;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 7px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    background: #0d6efd;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+#pauseBtn {
+    background: #f0ad4e;
+}
+
+#resetBtn {
+    background: #dc3545;
+}
+
+#status {
+    margin-top: 25px;
+    color: #555;
+}
+
+/* Hiệu ứng cảnh báo khi còn dưới 1 phút */
+.warning {
+    color: #dc3545 !important;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    0%, 100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 0.4;
+        transform: scale(1.05);
+    }
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    #timer {
+        font-size: 55px;
+    }
+
+    h1 {
+        font-size: 21px;
+    }
+
+    button {
+        padding: 10px 15px;
+    }
+}
